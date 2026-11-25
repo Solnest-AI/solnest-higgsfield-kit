@@ -1,0 +1,10 @@
+{
+  "kit": "higgsfield-kit",
+  "title": "Higgsfield Kit",
+  "tools": [
+    {"id": "higgsfield", "label": "Higgsfield connector", "connector": "connectors/higgsfield.md"},
+    {"id": "cli", "label": "Higgsfield CLI", "connector": "connectors/higgsfield-cli.md"},
+    {"id": "skills", "label": "Higgsfield skills", "connector": "connectors/higgsfield-skills.md"},
+    {"id": "catalog", "label": "Solnest model catalog", "connector": "connectors/solnest-catalog.md"}
+  ]
+}
